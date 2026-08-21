@@ -18,9 +18,9 @@ Ordered. Finish each phase before starting the next unless blocked.
 - [ ] Problems API (CRUD + tags)
 
 ### 2. Core algorithm
-- [ ] `calculateSM2` pure function
-- [ ] Vitest edge cases (first review, fail streak, EF floor, rating = 3)
-- [ ] Review API: `GET /reviews/due`, `POST /reviews/:problemId` (single txn)
+- [x] `calculateSM2` pure function
+- [x] Vitest edge cases (first review, fail streak, EF floor, rating = 3)
+- [x] Review API: `GET /reviews/due`, `POST /reviews/:problemId` (single txn)
 
 ### 3. Basic UI
 - [ ] API client (Axios + JWT + error shape)
