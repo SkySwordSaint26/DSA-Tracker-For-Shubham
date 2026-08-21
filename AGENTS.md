@@ -24,6 +24,7 @@ Single-user, mobile-first web app: log LeetCode solves, review with **SM-2** spa
 | Screens / journeys | `docs/user_flow.md` |
 | UI / UX / motion | `docs/ui.md` |
 | Branching | `docs/git-flow.md` |
+| Short / long-term task order | `docs/plan.md` |
 
 Skills (on-demand workflows): `.agents/skills/*/SKILL.md`
 
