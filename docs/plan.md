@@ -23,10 +23,10 @@ Ordered. Finish each phase before starting the next unless blocked.
 - [x] Review API: `GET /reviews/due`, `POST /reviews/:problemId` (single txn)
 
 ### 3. Basic UI
-- [ ] API client (Axios + JWT + error shape)
-- [ ] Auth UI (register once, then login)
-- [ ] Problem list / create / edit / delete
-- [ ] TanStack Query for server data
+- [x] API client (Axios + JWT + error shape)
+- [x] Auth UI (register once, then login)
+- [x] Problem list / create / edit / delete
+- [x] TanStack Query for server data
 
 ### 4. Import + Search
 - [ ] CSV import (parse → report → commit txn)
