@@ -5,6 +5,7 @@ import { requestId } from './middleware/requestId';
 import { errorHandler } from './middleware/errorHandler';
 import { authRouter } from './modules/auth';
 import { problemsRouter } from './modules/problems';
+import { reviewsRouter } from './modules/review';
 
 const app = express();
 
@@ -42,6 +43,7 @@ app.get('/api/health', (_req, res) => {
 
 app.use('/api/auth', authRouter);
 app.use('/api/problems', problemsRouter);
+app.use('/api/reviews', reviewsRouter);
 
 // ---------------------------------------------------------------------------
 // 404 + global error handler (must be last)
