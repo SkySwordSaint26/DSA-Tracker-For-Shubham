@@ -29,9 +29,9 @@ Ordered. Finish each phase before starting the next unless blocked.
 - [x] TanStack Query for server data
 
 ### 4. Import + Search
-- [ ] CSV import (parse → report → commit txn)
-- [ ] Search API + Redis cache (works with Redis down)
-- [ ] Search UI (debounced filters)
+- [x] CSV import (parse → report → commit txn)
+- [x] Search API + Redis cache (works with Redis down)
+- [x] Search UI (debounced filters)
 
 ### 5. Review Mode UI (flagship)
 - [ ] Due queue flashcards (flip, rate 1–5)
