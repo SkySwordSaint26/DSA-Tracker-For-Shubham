@@ -7,6 +7,8 @@ import { BottomNav } from './components/BottomNav';
 import { AuthPage } from './features/auth/AuthPage';
 import { ProblemList } from './features/problems/ProblemList';
 import { ProblemForm } from './features/problems/ProblemForm';
+import { ImportCSV } from './features/problems/ImportCSV';
+import { SearchPage } from './features/search/SearchPage';
 import './App.css';
 
 const queryClient = new QueryClient({
@@ -41,12 +43,6 @@ const PlaceholderReview = () => (
   </div>
 );
 
-const PlaceholderSearch = () => (
-  <div className="p-4 max-w-[480px] mx-auto text-center mt-20 font-mono text-text-secondary">
-    Debounced Search (Phase 4)
-  </div>
-);
-
 function App() {
   return (
     <QueryClientProvider client={queryClient}>
@@ -68,8 +64,9 @@ function App() {
               <Route path="/review" element={<PlaceholderReview />} />
               <Route path="/problems" element={<ProblemList />} />
               <Route path="/problems/new" element={<ProblemForm />} />
+              <Route path="/problems/import" element={<ImportCSV />} />
               <Route path="/problems/:id" element={<ProblemForm />} />
-              <Route path="/search" element={<PlaceholderSearch />} />
+              <Route path="/search" element={<SearchPage />} />
             </Route>
 
             {/* Fallback */}
