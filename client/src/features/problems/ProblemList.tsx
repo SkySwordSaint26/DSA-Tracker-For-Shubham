@@ -2,7 +2,7 @@ import React from 'react';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { useNavigate } from 'react-router-dom';
 import { problemsApi } from '../../api/problems';
-import { Plus, Trash2, Calendar, Clock } from 'lucide-react';
+import { Plus, Trash2, Calendar, Clock, Upload } from 'lucide-react';
 
 export const ProblemList: React.FC = () => {
   const navigate = useNavigate();
@@ -60,19 +60,36 @@ export const ProblemList: React.FC = () => {
   return (
     <div className="p-4 max-w-[480px] mx-auto pb-24 font-sans">
       <div className="flex items-center justify-between mb-6">
-        <h1 className="text-xl font-semibold text-text-primary">Problems Log</h1>
-        <span className="text-xs text-text-secondary font-mono">Total: {data?.pagination.total || 0}</span>
+        <div>
+          <h1 className="text-xl font-semibold text-text-primary">Problems Log</h1>
+          <span className="text-[10px] text-text-secondary font-mono">Total: {data?.pagination.total || 0}</span>
+        </div>
+        <button
+          onClick={() => navigate('/problems/import')}
+          className="flex items-center gap-1.5 rounded-md border border-border px-3 py-1.5 text-xs font-semibold text-text-secondary hover:text-text-primary hover:border-border-strong transition-colors cursor-pointer bg-bg-surface"
+        >
+          <Upload className="w-3.5 h-3.5" />
+          <span>Import CSV</span>
+        </button>
       </div>
 
       {problems.length === 0 ? (
         <div className="flex flex-col items-center justify-center rounded-xl border border-border bg-bg-surface p-8 text-center mt-12">
           <p className="text-text-secondary text-sm mb-4">No problems logged yet.</p>
-          <button
-            onClick={() => navigate('/problems/new')}
-            className="rounded-md bg-accent px-4 py-2 text-sm font-semibold text-bg-canvas hover:bg-accent-hover transition-colors cursor-pointer"
-          >
-            Add Your First Problem
-          </button>
+          <div className="flex flex-col gap-2 w-full">
+            <button
+              onClick={() => navigate('/problems/new')}
+              className="rounded-md bg-accent px-4 py-2 text-sm font-semibold text-bg-canvas hover:bg-accent-hover transition-colors cursor-pointer"
+            >
+              Add Your First Problem
+            </button>
+            <button
+              onClick={() => navigate('/problems/import')}
+              className="rounded-md border border-border px-4 py-2 text-sm font-semibold text-text-primary hover:border-border-strong transition-colors cursor-pointer bg-bg-surface"
+            >
+              Import LeetCode CSV
+            </button>
+          </div>
         </div>
       ) : (
         <div className="space-y-3">
